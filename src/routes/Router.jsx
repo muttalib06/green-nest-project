@@ -1,10 +1,15 @@
 import { createBrowserRouter } from "react-router";
 import MainLayout from "../layouts/MainLayout";
+import Home from "../pages/Home";
+import Plants from "../pages/Plants";
+import Profile from "../pages/Profile";
 
 export const router = createBrowserRouter([
-        {
-                path:"/",
-                element:<MainLayout></MainLayout>
-        }
-
-])
+  {
+    path: "/",
+    element: <MainLayout></MainLayout>,
+    children: [{ path: "/", element: <Home></Home> }],
+  },
+  { path: "plants", element: <Plants></Plants> },
+  { path: "profile", element: <Profile></Profile> },
+]);

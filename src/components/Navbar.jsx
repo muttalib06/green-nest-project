@@ -1,5 +1,6 @@
 import React from "react";
 import logo from "../assets/greenLogo-depositphotos-bgremover.png";
+import { NavLink } from "react-router";
 
 const Navbar = () => {
   return (
@@ -12,13 +13,13 @@ const Navbar = () => {
       <div>
         <ul className="flex gap-5 text-gray-500">
           <li>
-            <a href="">Home</a>
+            <NavLink to="/">Home</NavLink>
           </li>
           <li>
-            <a href="">Plants</a>
+            <NavLink to="/plants">Plants</NavLink>
           </li>
           <li>
-            <a href="">My Profile</a>
+            <NavLink to="/profile">My Profile</NavLink>
           </li>
         </ul>
       </div>
