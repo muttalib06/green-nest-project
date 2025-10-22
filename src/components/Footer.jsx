@@ -5,7 +5,8 @@ import { MdEmail } from "react-icons/md";
 
 const Footer = () => {
   return (
-    <div className="bg-[#ffffff] flex justify-around items-center py-30 ">
+   <div className="bg-[#ffffff] ">
+         <div className="flex justify-around items-start py-30 ">
       <div className="space-y-4">
         <h3 className="text-[.9rem] text-[#text-[#313232]">COMPANY</h3>
         <ul className="text-[.8rem] space-y-4 text-gray-500">
@@ -75,7 +76,7 @@ const Footer = () => {
           </li>
         </ul>
       </div>
-      <div className="space-y-4">
+      <div className="space-y-8">
         <h3 className="text-[.9rem]  text-[#313232]">Stay IN THE LOOP</h3>
         <p  className="text-[.8rem] text-gray-500">
           Stay in the loop with special offers,plant parenting tips and more
@@ -105,6 +106,10 @@ const Footer = () => {
         </ul>
       </div>
     </div>
+     <div className="border-t border-gray-200 text-center py-5">
+        <p className="text-[.8rem]  text-gray-500">© 2025 GreenNest. All rights reserved.</p>
+     </div>
+   </div>
   );
 };
 

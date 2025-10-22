@@ -11,15 +11,15 @@ const Navbar = () => {
       </div>
 
       <div>
-        <ul className="flex gap-5 text-gray-500">
+        <ul className="flex gap-5 primary-color text-[.9rem]">
           <li>
-            <NavLink to="/">Home</NavLink>
+            <NavLink to="/">HOME</NavLink>
           </li>
           <li>
-            <NavLink to="/plants">Plants</NavLink>
+            <NavLink to="/plants">PlANTS</NavLink>
           </li>
           <li>
-            <NavLink to="/profile">My Profile</NavLink>
+            <NavLink to="/profile">MY PROFILE</NavLink>
           </li>
         </ul>
       </div>
