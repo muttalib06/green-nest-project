@@ -8,7 +8,16 @@ export const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayout></MainLayout>,
-    children: [{ path: "/", element: <Home></Home> }],
+    children: [
+      {
+        path: "/",
+        loader: async () => {
+          const response = await fetch("/plants.json");
+          return response.json();
+        },
+        element: <Home></Home>,
+      },
+    ],
   },
   { path: "plants", element: <Plants></Plants> },
   { path: "profile", element: <Profile></Profile> },

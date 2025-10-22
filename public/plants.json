@@ -9,19 +9,49 @@
     "careLevel": "Easy",
     "description": "A hardy plant that purifies indoor air and thrives in low light.",
     "image": "https://plus.unsplash.com/premium_photo-1674237276501-595398f90f87?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=723",
-    "providerName": "UrbanGreen Studio"
+    "providerName": "UrbanGreen Studio",
+    "watering": {
+      "frequency": "Every 2-3 weeks",
+      "amount": "Water sparingly",
+      "tips": "Prefers to dry out completely between waterings"
+    },
+    "sunlight": {
+      "requirement": "Low to bright indirect light",
+      "duration": "2-8 hours daily",
+      "tips": "Extremely adaptable"
+    },
+    "fertilizing": {
+      "frequency": "Once or twice in spring and summer",
+      "type": "Cactus fertilizer",
+      "tips": "Minimal feeding needed"
+    }
   },
   {
     "plantId": 2,
     "plantName": "Peace Lily",
     "category": "Flowering",
     "price": 22,
-    "rating": 4.7,
+    "rating": 4.6,
     "availableStock": 8,
     "careLevel": "Medium",
     "description": "Elegant white blooms and glossy leaves that filter toxins from the air.",
     "image": "https://images.unsplash.com/photo-1604762511431-6280a12cb835?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1171",
-    "providerName": "Nature Bloom"
+    "providerName": "Nature Bloom",
+    "watering": {
+      "frequency": "Every 1-2 weeks",
+      "amount": "Keep soil moist but not waterlogged",
+      "tips": "Droops when thirsty as a signal"
+    },
+    "sunlight": {
+      "requirement": "Low to medium indirect light",
+      "duration": "4-6 hours daily",
+      "tips": "Can handle shade well"
+    },
+    "fertilizing": {
+      "frequency": "Every 4-6 weeks in growing season",
+      "type": "Balanced liquid fertilizer",
+      "tips": "Reduce in winter"
+    }
   },
   {
     "plantId": 3,
@@ -33,7 +63,22 @@
     "careLevel": "Easy",
     "description": "A classic indoor plant with arching green and white striped leaves.",
     "image": "https://plus.unsplash.com/premium_photo-1673203734665-0a534c043b7f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
-    "providerName": "Leafy Living"
+    "providerName": "Leafy Living",
+    "watering": {
+      "frequency": "Every 1-2 weeks",
+      "amount": "Keep moderately moist",
+      "tips": "Tolerates some neglect"
+    },
+    "sunlight": {
+      "requirement": "Bright, indirect light",
+      "duration": "6-8 hours daily",
+      "tips": "Can adapt to various light conditions"
+    },
+    "fertilizing": {
+      "frequency": "Every 4-6 weeks",
+      "type": "General-purpose fertilizer",
+      "tips": "Very forgiving with feeding"
+    }
   },
   {
     "plantId": 4,
@@ -45,7 +90,22 @@
     "careLevel": "Easy",
     "description": "A medicinal succulent known for its soothing gel and easy care.",
     "image": "https://images.unsplash.com/photo-1603436326446-74e2d65f3168?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=771",
-    "providerName": "GreenNest Plants"
+    "providerName": "GreenNest Plants",
+    "watering": {
+      "frequency": "Every 3 weeks",
+      "amount": "Water deeply but infrequently",
+      "tips": "Allow soil to dry completely between waterings"
+    },
+    "sunlight": {
+      "requirement": "Bright light",
+      "duration": "6+ hours daily",
+      "tips": "Loves sunlight and will thrive on a sunny windowsill"
+    },
+    "fertilizing": {
+      "frequency": "Once or twice yearly",
+      "type": "Succulent fertilizer",
+      "tips": "Minimal fertilizing required"
+    }
   },
   {
     "plantId": 5,
@@ -57,19 +117,49 @@
     "careLevel": "Easy",
     "description": "Glossy, dark green leaves that thrive in minimal light and neglect.",
     "image": "https://plus.unsplash.com/premium_photo-1681807326535-621ae5ef9da3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=725",
-    "providerName": "FreshRoots Studio"
+    "providerName": "FreshRoots Studio",
+    "watering": {
+      "frequency": "Every 2-3 weeks",
+      "amount": "Water sparingly",
+      "tips": "Extremely drought tolerant"
+    },
+    "sunlight": {
+      "requirement": "Low to bright indirect light",
+      "duration": "2-6 hours daily",
+      "tips": "Perfect for offices and low-light spaces"
+    },
+    "fertilizing": {
+      "frequency": "Every 6 months",
+      "type": "General-purpose fertilizer",
+      "tips": "Very low maintenance"
+    }
   },
   {
     "plantId": 6,
     "plantName": "Pothos",
     "category": "Hanging Plant",
     "price": 16,
-    "rating": 4.7,
+    "rating": 4.6,
     "availableStock": 20,
     "careLevel": "Easy",
     "description": "A fast-growing vine with heart-shaped leaves, perfect for hanging pots.",
     "image": "https://images.unsplash.com/photo-1604762512641-cc4ac4e7b279?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
-    "providerName": "Nature Bloom"
+    "providerName": "Nature Bloom",
+    "watering": {
+      "frequency": "Every 1-3 weeks",
+      "amount": "Water when top 2 inches feel dry",
+      "tips": "Very forgiving plant"
+    },
+    "sunlight": {
+      "requirement": "Low to medium indirect light",
+      "duration": "4-6 hours daily",
+      "tips": "Can survive in low light"
+    },
+    "fertilizing": {
+      "frequency": "Every 4-6 weeks",
+      "type": "General-purpose fertilizer",
+      "tips": "Half-strength solution recommended"
+    }
   },
   {
     "plantId": 7,
@@ -81,7 +171,22 @@
     "careLevel": "Medium",
     "description": "Lush green fronds that add humidity and freshness to any room.",
     "image": "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764",
-    "providerName": "UrbanGreen Studio"
+    "providerName": "UrbanGreen Studio",
+    "watering": {
+      "frequency": "3-4 times per week",
+      "amount": "Keep soil consistently moist",
+      "tips": "Prefers humid environment, mist regularly"
+    },
+    "sunlight": {
+      "requirement": "Bright, indirect light",
+      "duration": "6-8 hours daily",
+      "tips": "Avoid direct sunlight"
+    },
+    "fertilizing": {
+      "frequency": "Every 4 weeks",
+      "type": "Diluted liquid fertilizer",
+      "tips": "Keep humidity high for best results"
+    }
   },
   {
     "plantId": 8,
@@ -93,7 +198,22 @@
     "careLevel": "Easy",
     "description": "Attractive foliage with silver patterns that tolerate low light conditions.",
     "image": "https://images.unsplash.com/photo-1604762512601-335085b1e11c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
-    "providerName": "Leafy Living"
+    "providerName": "Leafy Living",
+    "watering": {
+      "frequency": "Every 1-2 weeks",
+      "amount": "Keep soil slightly moist",
+      "tips": "Reduce watering in winter"
+    },
+    "sunlight": {
+      "requirement": "Low to medium indirect light",
+      "duration": "3-6 hours daily",
+      "tips": "Very adaptable to different lighting"
+    },
+    "fertilizing": {
+      "frequency": "Every 4-6 weeks",
+      "type": "Balanced fertilizer",
+      "tips": "Low fertilizer needs"
+    }
   },
   {
     "plantId": 9,
@@ -105,7 +225,22 @@
     "careLevel": "Medium",
     "description": "Thick, glossy leaves that bring a tropical feel to your space.",
     "image": "https://images.unsplash.com/photo-1567225557594-88d73e55f2cb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
-    "providerName": "GreenNest Plants"
+    "providerName": "GreenNest Plants",
+    "watering": {
+      "frequency": "Every 1-2 weeks",
+      "amount": "Let soil dry between waterings",
+      "tips": "Less water in winter months"
+    },
+    "sunlight": {
+      "requirement": "Bright, indirect light",
+      "duration": "6+ hours daily",
+      "tips": "Rotate plant weekly for even growth"
+    },
+    "fertilizing": {
+      "frequency": "Every 4 weeks in growing season",
+      "type": "Balanced fertilizer",
+      "tips": "Stop feeding in fall and winter"
+    }
   },
   {
     "plantId": 10,
@@ -117,7 +252,22 @@
     "careLevel": "Medium",
     "description": "A vibrant palm that adds freshness and improves indoor air quality.",
     "image": "https://images.unsplash.com/photo-1604762512641-cc4ac4e7b279?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
-    "providerName": "UrbanGreen Studio"
+    "providerName": "UrbanGreen Studio",
+    "watering": {
+      "frequency": "2-3 times per week",
+      "amount": "Keep soil moist",
+      "tips": "Prefers humid conditions"
+    },
+    "sunlight": {
+      "requirement": "Bright, indirect light",
+      "duration": "6+ hours daily",
+      "tips": "Sensitive to low light"
+    },
+    "fertilizing": {
+      "frequency": "Every 2-4 weeks",
+      "type": "Palm-specific fertilizer",
+      "tips": "Needs regular feeding during growing season"
+    }
   },
   {
     "plantId": 11,
@@ -129,7 +279,22 @@
     "careLevel": "Easy",
     "description": "A charming succulent with thick oval leaves symbolizing prosperity.",
     "image": "https://images.unsplash.com/photo-1604762512526-b7ce049b5764?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
-    "providerName": "FreshRoots Studio"
+    "providerName": "FreshRoots Studio",
+    "watering": {
+      "frequency": "Every 2-3 weeks",
+      "amount": "Water deeply but infrequently",
+      "tips": "Allow soil to dry out between waterings"
+    },
+    "sunlight": {
+      "requirement": "Bright light",
+      "duration": "6+ hours daily",
+      "tips": "Prefers sunny locations"
+    },
+    "fertilizing": {
+      "frequency": "Once or twice yearly",
+      "type": "Cactus/succulent fertilizer",
+      "tips": "Very low maintenance"
+    }
   },
   {
     "plantId": 12,
@@ -141,6 +306,21 @@
     "careLevel": "Hard",
     "description": "Beautiful patterned leaves that move with light, perfect for humid rooms.",
     "image": "https://images.unsplash.com/photo-1544474921-9df05bc76d66?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
-    "providerName": "Leafy Living"
+    "providerName": "Leafy Living",
+    "watering": {
+      "frequency": "2-3 times per week",
+      "amount": "Keep soil consistently moist",
+      "tips": "Use filtered or distilled water to avoid leaf spots"
+    },
+    "sunlight": {
+      "requirement": "Medium, indirect light",
+      "duration": "4-6 hours daily",
+      "tips": "Sensitive to direct sunlight"
+    },
+    "fertilizing": {
+      "frequency": "Every 4 weeks",
+      "type": "Diluted balanced fertilizer",
+      "tips": "Prefers high humidity environment"
+    }
   }
 ]

@@ -54,8 +54,8 @@ const Banner = () => {
             <div className=" flex justify-between items-center max-w-[80%] mx-auto">
               <div className="flex-1 space-y-3">
                 <h1 className="text-4xl">
-                  Uncomplicate <br /> indoor{" "}
-                  <span className="italic">gardening</span>
+                  Give the<br /> gift of{" "}
+                  <span className="italic">greenery</span>
                 </h1>
                 <p className="text-[#313232]">
                   Transform your home into a green sanctuary with beautiful,
@@ -81,8 +81,8 @@ const Banner = () => {
             <div className=" flex justify-between items-center max-w-[80%] mx-auto">
               <div className="flex-1 space-y-3">
                 <h1 className="text-4xl">
-                  Uncomplicate <br /> indoor{" "}
-                  <span className="italic">gardening</span>
+                  Everyone loves a <br /> green{" "}
+                  <span className="italic">gift</span>
                 </h1>
                 <p className="text-[#313232]">
                   Transform your home into a green sanctuary with beautiful,

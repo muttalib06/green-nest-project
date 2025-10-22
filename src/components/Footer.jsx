@@ -5,7 +5,7 @@ import { MdEmail } from "react-icons/md";
 
 const Footer = () => {
   return (
-   <div className="bg-[#ffffff] ">
+   <div className="bg-[#ffffff] mt-10 ">
          <div className="flex justify-around items-start py-30 ">
       <div className="space-y-4">
         <h3 className="text-[.9rem] text-[#text-[#313232]">COMPANY</h3>

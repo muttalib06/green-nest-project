@@ -1,12 +1,29 @@
-import React from 'react';
+import React, { useEffect, useState } from "react";
+import { useLoaderData } from "react-router";
+import PlantsCard from "../components/PlantsCard";
+import PlantCare from "../components/PlantCare";
 
 const Home = () => {
-        return (
-                <div>
-                        <h2>Home</h2>
-                        
-                </div>
-        );
+  const [plants, setPlants] = useState([]);
+  const plantsData = useLoaderData();
+
+  useEffect(() => {
+    const filteredData = plantsData.filter((plant) => plant.rating > 4.6);
+    setPlants(filteredData);
+  }, [plantsData]);
+  return (
+    <div className="max-w-[80%] mx-auto mt-5">
+      <h2 className="text-center text-3xl">Most Popular</h2>
+      <div className="grid grid-cols-3 gap-6 mt-5">
+        {plants.map(plant => <PlantsCard key={plant.plantId} plant={plant}></PlantsCard>)}
+      </div>
+
+        <div className="mt-10">
+          <h2 className="text-center text-3xl">Plant Care <span>Guide</span></h2>
+          <PlantCare plantsData={plantsData}></PlantCare>
+        </div>
+    </div>
+  );
 };
 
 export default Home;
