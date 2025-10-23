@@ -1,17 +1,25 @@
-import React, { useState } from "react";
+import React, {useEffect, useState } from "react";
 import { BiLeaf } from "react-icons/bi";
 import { BsDroplet } from "react-icons/bs";
 import { PiSunLight } from "react-icons/pi";
 
 const PlantCare = ({ plantsData }) => {
   const [plant, setPlant] = useState({});
-  console.log(plant);
+  const [active, setActive] = useState(null);
+  useEffect(() => {
+    if (plantsData && plantsData.length > 0) {
+      const firstPlant = plantsData[0];
+      setPlant(firstPlant);
+      setActive(firstPlant.plantId);
+    }
+  }, []);
 
   const handleClick = (id) => {
     const findPlant = plantsData.find(
       (singlePlant) => singlePlant.plantId === id
     );
     setPlant(findPlant);
+    setActive(id);
   };
 
   return (
@@ -22,7 +30,12 @@ const PlantCare = ({ plantsData }) => {
           {plantsData.map((singlePlant) => (
             <li className="hover:text-gray-400" key={singlePlant.plantId}>
               {" "}
-              <button onClick={() => handleClick(singlePlant.plantId)}>
+              <button
+                className={`${
+                  active === singlePlant.plantId ? "text-gray-400" : ""
+                }`}
+                onClick={() => handleClick(singlePlant.plantId)}
+              >
                 {singlePlant.plantName}
               </button>
             </li>
@@ -42,16 +55,22 @@ const PlantCare = ({ plantsData }) => {
           <div className="space-y-3">
             <div>
               <p className="text-xs  uppercase tracking-wide">Frequency</p>
-              <p className="text-blue-400 font-semibold">{plant?.watering?.frequency}</p>
+              <p className="text-blue-400 font-semibold">
+                {plant?.watering?.frequency}
+              </p>
             </div>
             <div>
               <p className="text-xs text-gray-400 uppercase tracking-wide">
                 Amount
               </p>
-              <p className="text-blue-400 font-semibold">{plant?.watering?.amount}</p>
+              <p className="text-blue-400 font-semibold">
+                {plant?.watering?.amount}
+              </p>
             </div>
             <div className="pt-2 border-t border-blue-500/20">
-              <p className="text-xs text-blue-400 italic">{plant?.watering?.tips}</p>
+              <p className="text-xs text-blue-400 italic">
+                {plant?.watering?.tips}
+              </p>
             </div>
           </div>
         </div>
@@ -70,16 +89,22 @@ const PlantCare = ({ plantsData }) => {
               <p className="text-xs text-gray-400 uppercase tracking-wide">
                 Requirement
               </p>
-              <p className="text-orange-400 font-semibold">sunlight</p>
+              <p className="text-orange-400 font-semibold">
+                {plant?.sunlight?.requirement}
+              </p>
             </div>
             <div>
               <p className="text-xs text-gray-400 uppercase tracking-wide">
                 Duration
               </p>
-              <p className="text-orange-400 font-semibold">duration</p>
+              <p className="text-orange-400 font-semibold">
+                {plant?.sunlight?.duration}
+              </p>
             </div>
             <div className="pt-2 border-t border-yellow-500/20">
-              <p className="text-xs text-orange-400 italic">tips</p>
+              <p className="text-xs text-orange-400 italic">
+                {plant?.sunlight?.tips}
+              </p>
             </div>
           </div>
         </div>
@@ -98,16 +123,22 @@ const PlantCare = ({ plantsData }) => {
               <p className="text-xs text-gray-400 uppercase tracking-wide">
                 Frequency
               </p>
-              <p className="text-[#82b440]  font-semibold">fertilizer</p>
+              <p className="text-[#82b440]  font-semibold">
+                {plant?.fertilizing?.frequency}
+              </p>
             </div>
             <div>
               <p className="text-xs text-gray-400 uppercase tracking-wide">
                 Type
               </p>
-              <p className="text-[#82b440] font-semibold">fertilizer</p>
+              <p className="text-[#82b440] font-semibold">
+                {plant?.fertilizing?.type}
+              </p>
             </div>
             <div className="pt-2 border-t border-green-500/20">
-              <p className="text-xs text-[#82b440] italic">💡fertilizer</p>
+              <p className="text-xs text-[#82b440] italic">
+                {plant?.fertilizing?.tips}
+              </p>
             </div>
           </div>
         </div>
