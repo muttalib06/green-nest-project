@@ -1,8 +1,18 @@
-import React from "react";
+import { use } from "react";
 import logo from "../assets/greenLogo-depositphotos-bgremover.png";
 import { NavLink } from "react-router";
-
+import { AuthContext } from "../provider/AuthProvider";
 const Navbar = () => {
+  const { user, logOut } = use(AuthContext);
+  const handleLogOut = () => {
+    logOut()
+      .then(() => {
+        alert("Sign Out successfully");
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
   return (
     <div className="max-w-[80%] mx-auto flex justify-between items-center py-5">
       <div className="text-2xl flex gap-2 items-center">
@@ -24,7 +34,9 @@ const Navbar = () => {
         </ul>
       </div>
 
-      <NavLink to="/login" className="btn bg-[#fcf9f3] border-gray-400">Login</NavLink>
+      <NavLink to="/login" className="btn bg-[#fcf9f3] border-gray-400">
+        {user ? "Logout" : "Login"}
+      </NavLink>
     </div>
   );
 };

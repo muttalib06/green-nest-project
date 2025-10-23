@@ -1,10 +1,48 @@
-import React from "react";
+import React, { use, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import loginImg from "../assets/chris-lee-70l1tDAI6rM-unsplash 1.png";
-import { NavLink } from "react-router";
+import { NavLink, useNavigate } from "react-router";
+import { AuthContext } from "../provider/AuthProvider";
+import Spinner from "../components/Spinner/Spinner";
 
 const SignUp = () => {
+  const [loading, setLoading] = useState(false);
+  const navigate = useNavigate();
+  const { createUser, signInWithGoogle, setUser } = use(AuthContext);
+  const handleSignUp = (e) => {
+    e.preventDefault();
+    const email = e.target.email.value;
+    const password = e.target.password.value;
+    setLoading(true);
+    createUser(email, password)
+      .then((result) => {
+        const user = result.user;
+        setUser(user);
+
+        navigate("/");
+      })
+      .catch((error) => {
+        console.log(error.message);
+        setLoading(false);
+      });
+  };
+
+  const handleLoginWithGoogle = () => {
+    signInWithGoogle()
+      .then((result) => {
+        const user = result.user;
+        setUser(user);
+        navigate("/");
+      })
+      .catch((error) => {
+        console.log(error.message);
+      });
+  };
+
+  if (loading) {
+    return <Spinner></Spinner>;
+  }
   return (
     <div className="bg-[#fcf9f3]">
       <header className="bg-[#fcf9f3]">
@@ -16,7 +54,7 @@ const SignUp = () => {
         <div className=" bg-white flex gap-20  items-center p-20 rounded">
           <div>
             <div className="flex items-center justify-between">
-              <form className="space-y-3">
+              <form onSubmit={handleSignUp} className="space-y-3">
                 <div>
                   <label>Name</label> <br />
                   <input
@@ -24,7 +62,7 @@ const SignUp = () => {
                     name="name"
                     autoComplete="off"
                     placeholder="Enter Your Name"
-                    className="border text-[.8rem] text-gray-400  rounded-2xl px-3 py-1 mt-1 w-80"
+                    className="border text-[.8rem]   rounded-2xl px-3 py-1 mt-1 w-80"
                   />
                 </div>
                 <div>
@@ -34,7 +72,7 @@ const SignUp = () => {
                     name="email"
                     autoComplete="off"
                     placeholder="Enter Your Email"
-                    className="border text-[.8rem] text-gray-400  rounded-2xl px-3 py-1 mt-1 w-80"
+                    className="border text-[.8rem]   rounded-2xl px-3 py-1 mt-1 w-80"
                   />
                 </div>
                 <div>
@@ -44,21 +82,25 @@ const SignUp = () => {
                     name="photoUrl"
                     autoComplete="off"
                     placeholder="Photo URL"
-                    className="border text-[.8rem] text-gray-400  rounded-2xl px-3 py-1 mt-1 w-80"
+                    className="border text-[.8rem]   rounded-2xl px-3 py-1 mt-1 w-80"
                   />
                 </div>
                 <div>
                   <label>Password</label> <br />
                   <input
                     type="password"
+                    name="password"
                     placeholder="Enter Your Password"
-                    className="border text-[.8rem] text-gray-400 rounded-2xl px-3 py-1 mt-1 w-80"
+                    className="border text-[.8rem]  rounded-2xl px-3 py-1 mt-1 w-80"
                   />
                 </div>
                 <p className="text-[.8rem] mt-3">Forgot Password?</p>
 
-                <button className="border text-[.8rem] text-gray-400 rounded-2xl px-3 py-1 mt-5 w-80 bg-[#3A5B22] text-white">
-                  Login
+                <button
+                  type="submit"
+                  className="border text-[.8rem] rounded-2xl px-3 py-1 mt-5 w-80 bg-[#3A5B22] text-white"
+                >
+                  Sign Up
                 </button>
               </form>
             </div>
@@ -68,7 +110,10 @@ const SignUp = () => {
               <div className="flex-grow border-t border-gray-300"></div>
             </div>
 
-            <button className="border flex gap-2 items-center w-80 justify-center bg-white text-black border-[#e5e5e5] rounded-2xl px-3 py-1">
+            <button
+              onClick={handleLoginWithGoogle}
+              className="border flex gap-2 items-center w-80 justify-center bg-white text-black border-[#e5e5e5] rounded-2xl px-3 py-1"
+            >
               <svg
                 aria-label="Google logo"
                 width="16"
@@ -100,13 +145,13 @@ const SignUp = () => {
             </button>
 
             <p className="font-bold text-[.8rem] text-center mt-4">
-             Already have an account?{" "}
+              Already have an account?{" "}
               <span className="text-blue-500">
                 <NavLink to="/login">Login</NavLink>
               </span>
             </p>
           </div>
-          <img className="h-90 rounded" src={loginImg} alt="" />
+          <img className="h-96 rounded" src={loginImg} alt="" />
         </div>
       </div>
       <Footer></Footer>

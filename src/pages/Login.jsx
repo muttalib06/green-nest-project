@@ -1,22 +1,59 @@
-import React from "react";
+import React, { use, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import loginImg from "../assets/chris-lee-70l1tDAI6rM-unsplash 1.png";
-import { NavLink } from "react-router";
+import { NavLink, useNavigate } from "react-router";
+import { AuthContext } from "../provider/AuthProvider";
+import Spinner from "../components/Spinner/Spinner";
 
 const Login = () => {
+  const [loading, setLoading] = useState(false);
+  const navigate = useNavigate();
+  const { signIn, signInWithGoogle } = use(AuthContext);
+  const handleLogin = (e) => {
+    e.preventDefault();
+    const email = e.target.email.value;
+    const password = e.target.password.value;
+    setLoading(true);
+    signIn(email, password)
+      .then((result) => {
+        const user = result.user;
+        navigate("/");
+        console.log(user);
+      })
+      .catch((error) => {
+        console.log(error.message);
+        setLoading(false);
+      });
+  };
+
+  const handleLoginWithGoogle = () => {
+    signInWithGoogle()
+    .then((result) => {
+      const user = result.user;
+      navigate("/")
+      console.log(user);
+    }).catch((error) => {
+      console.log(error.message);
+    });
+  };
+  if (loading) {
+    return <Spinner></Spinner>;
+  }
   return (
     <div className="bg-[#fcf9f3]">
       <header className="bg-[#fcf9f3]">
         <Navbar></Navbar>
       </header>
       <div className="  flex justify-center items-center flex-col mt-20 p-20">
-        <h2 className="text-3xl font-bold my-4">Sign In and Grow Your Indoor Garden</h2>
+        <h2 className="text-3xl font-bold my-4">
+          Sign In and Grow Your Indoor Garden
+        </h2>
 
         <div className=" bg-white flex gap-20  items-center p-20 rounded">
           <div>
             <div className="flex items-center justify-between">
-              <form>
+              <form onSubmit={handleLogin}>
                 <div>
                   <label>Email</label> <br />
                   <input
@@ -24,20 +61,24 @@ const Login = () => {
                     name="email"
                     autoComplete="off"
                     placeholder="Enter Your Email"
-                    className="border text-[.8rem] text-gray-400  rounded-2xl px-3 py-1 mt-1 w-80"
+                    className="border text-[.8rem]   rounded-2xl px-3 py-1 mt-1 w-80"
                   />
                 </div>
                 <div className="mt-4">
                   <label>Password</label> <br />
                   <input
                     type="password"
+                    name="password"
                     placeholder="Enter Your Password"
-                    className="border text-[.8rem] text-gray-400 rounded-2xl px-3 py-1 mt-1 w-80"
+                    className="border text-[.8rem] rounded-2xl px-3 py-1 mt-1 w-80"
                   />
                 </div>
                 <p className="text-[.8rem] mt-3">Forgot Password?</p>
 
-                <button className="border rounded-2xl px-3 py-1 mt-5 w-80 bg-[#3A5B22] text-white">
+                <button
+                  type="submit"
+                  className="border rounded-2xl px-3 py-1 mt-5 w-80 bg-[#3A5B22] text-white"
+                >
                   Login
                 </button>
               </form>
@@ -48,7 +89,7 @@ const Login = () => {
               <div className="flex-grow border-t border-gray-300"></div>
             </div>
 
-            <button className="border flex gap-2 items-center w-80 justify-center bg-white text-black border-[#e5e5e5] rounded-2xl px-3 py-1">
+            <button onClick={handleLoginWithGoogle} className="border flex gap-2 items-center w-80 justify-center bg-white text-black border-[#e5e5e5] rounded-2xl px-3 py-1">
               <svg
                 aria-label="Google logo"
                 width="16"
