@@ -3,6 +3,7 @@ import MainLayout from "../layouts/MainLayout";
 import Home from "../pages/Home";
 import Plants from "../pages/Plants";
 import Profile from "../pages/Profile";
+import Login from "../pages/Login";
 
 export const router = createBrowserRouter([
   {
@@ -19,6 +20,7 @@ export const router = createBrowserRouter([
       },
     ],
   },
+  { path: "login", element: <Login></Login> },
   { path: "plants", element: <Plants></Plants> },
   { path: "profile", element: <Profile></Profile> },
 ]);

@@ -6,7 +6,7 @@ const Navbar = () => {
   return (
     <div className="max-w-[80%] mx-auto flex justify-between items-center py-5">
       <div className="text-2xl flex gap-2 items-center">
-        <img className="w-[80px]" src={logo} alt="" />
+        <img className="w-20" src={logo} alt="" />
         <h2 className="font-bold text-[#224229]">Green Nest</h2>
       </div>
 
@@ -24,7 +24,7 @@ const Navbar = () => {
         </ul>
       </div>
 
-      <button className="btn bg-[#fcf9f3] border-gray-400">Login</button>
+      <NavLink to="/login" className="btn bg-[#fcf9f3] border-gray-400">Login</NavLink>
     </div>
   );
 };
