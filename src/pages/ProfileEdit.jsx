@@ -1,10 +1,35 @@
-import React, { use } from "react";
+import React, { use, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { AuthContext } from "../provider/AuthProvider";
+import { useNavigate } from "react-router";
+import Spinner from "../components/Spinner/Spinner";
 
 const ProfileEdit = () => {
-  const { user } = use(AuthContext);
+  const { user, updateUserProfile } = use(AuthContext);
+  const [displayName, setDisplayName] = useState(user?.displayName || "");
+  const [photoUrl, setPhotoUrl] = useState(user?.photoURL || "");
+  const [loading, setLoading] = useState(false);
+  const navigate = useNavigate();
+  const handleUpdate = (e) => {
+    e.preventDefault();
+    setLoading(true);
+
+    updateUserProfile(displayName, photoUrl)
+      .then(() => {
+        navigate("/profile");
+      })
+      .catch((error) => {
+        console.log(error.message);
+      })
+      .finally(() => {
+        setLoading(false);
+      });
+  };
+
+  if (loading) {
+    return <Spinner></Spinner>;
+  }
   return (
     <div className="bg-[#fcf9f3]">
       <Navbar></Navbar>
@@ -18,16 +43,28 @@ const ProfileEdit = () => {
 
           <img className="w-28 h-28 rounded-full" src={user?.photoURL} alt="" />
 
-          <form className="space-y-3 mt-3">
+          <form onSubmit={handleUpdate} className="space-y-3 mt-3">
             <div className="border p-4 rounded-xl">
               <label>Name</label> <br />
-              <input type="text" className="focus:outline-none" />
+              <input
+                onChange={(e) => setDisplayName(e.target.value)}
+                type="text"
+                value={displayName}
+                className="focus:outline-none"
+              />
             </div>
             <div className="border p-4 rounded-xl">
               <label>Photo URL</label> <br />
-              <input type="text" className="focus:outline-none"/>
+              <input
+                onChange={(e) => setPhotoUrl(e.target.value)}
+                type="text"
+                value={photoUrl}
+                className="focus:outline-none"
+              />
             </div>
-            <button className="bg-[#b3a394] btn rounded-xl">Change</button>
+            <button type="submit" className="bg-[#b3a394] btn rounded-xl">
+              Change
+            </button>
           </form>
         </div>
       </div>
