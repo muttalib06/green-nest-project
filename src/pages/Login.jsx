@@ -8,14 +8,29 @@ import Spinner from "../components/Spinner/Spinner";
 
 const Login = () => {
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
   const navigate = useNavigate();
   const { signIn, signInWithGoogle } = use(AuthContext);
   const handleLogin = (e) => {
     e.preventDefault();
     const email = e.target.email.value;
     const password = e.target.password.value;
+    setError("");
     setLoading(true);
     signIn(email, password)
+      .then((result) => {
+        const user = result.user;
+        navigate("/");
+      })
+      .catch((error) => {
+        console.log(error.message);
+        setError("Invalid email or password.Please try again!")
+        setLoading(false);
+      });
+  };
+
+  const handleLoginWithGoogle = () => {
+    signInWithGoogle()
       .then((result) => {
         const user = result.user;
         navigate("/");
@@ -23,19 +38,7 @@ const Login = () => {
       })
       .catch((error) => {
         console.log(error.message);
-        setLoading(false);
       });
-  };
-
-  const handleLoginWithGoogle = () => {
-    signInWithGoogle()
-    .then((result) => {
-      const user = result.user;
-      navigate("/")
-      console.log(user);
-    }).catch((error) => {
-      console.log(error.message);
-    });
   };
   if (loading) {
     return <Spinner></Spinner>;
@@ -75,6 +78,8 @@ const Login = () => {
                 </div>
                 <p className="text-[.8rem] mt-3">Forgot Password?</p>
 
+               <p className="text-red-500 text-[.8rem]">{error}</p>
+
                 <button
                   type="submit"
                   className="border rounded-2xl px-3 py-1 mt-5 w-80 bg-[#3A5B22] text-white"
@@ -89,7 +94,10 @@ const Login = () => {
               <div className="flex-grow border-t border-gray-300"></div>
             </div>
 
-            <button onClick={handleLoginWithGoogle} className="border flex gap-2 items-center w-80 justify-center bg-white text-black border-[#e5e5e5] rounded-2xl px-3 py-1">
+            <button
+              onClick={handleLoginWithGoogle}
+              className="border flex gap-2 items-center w-80 justify-center bg-white text-black border-[#e5e5e5] rounded-2xl px-3 py-1"
+            >
               <svg
                 aria-label="Google logo"
                 width="16"

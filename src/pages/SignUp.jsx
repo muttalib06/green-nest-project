@@ -8,17 +8,48 @@ import Spinner from "../components/Spinner/Spinner";
 
 const SignUp = () => {
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
   const navigate = useNavigate();
-  const { createUser, signInWithGoogle, setUser } = use(AuthContext);
+  const { createUser, signInWithGoogle, setUser, updateUserProfile } =
+    use(AuthContext);
   const handleSignUp = (e) => {
     e.preventDefault();
     const email = e.target.email.value;
     const password = e.target.password.value;
+    const photoUrl = e.target.photoUrl.value;
+    const name = e.target.name.value;
+    setError("");
+    // password validation
+    if (!password) {
+      setError("please enter your password");
+      return;
+    }
+    if (password.length < 6) {
+      setError("password must be at least 6 characters long");
+      return;
+    }
+    if (!/[A-Z]/.test(password)) {
+      setError("password must contain at least one uppercase letter (A-Z)!");
+      return;
+    }
+    if (!/[a-z]/.test(password)) {
+      setError("Password must contain at least one lowercase letter (a-z)!");
+      return;
+    }
     setLoading(true);
     createUser(email, password)
       .then((result) => {
         const user = result.user;
         setUser(user);
+
+        updateUserProfile(name, photoUrl)
+          .then(() => {
+            console.log("profile updated successfully");
+          })
+          .catch((error) => {
+            console.log(error.message);
+          });
+        console.log(user);
 
         navigate("/");
       })
@@ -94,7 +125,8 @@ const SignUp = () => {
                     className="border text-[.8rem]  rounded-2xl px-3 py-1 mt-1 w-80"
                   />
                 </div>
-                <p className="text-[.8rem] mt-3">Forgot Password?</p>
+                <p className="text-red-500 text-[.8rem]">{error}</p>
+                <p className="text-[.8rem] mt-2">Forgot Password?</p>
 
                 <button
                   type="submit"

@@ -34,9 +34,18 @@ const Navbar = () => {
         </ul>
       </div>
 
-      <NavLink to="/login" className="btn bg-[#fcf9f3] border-gray-400">
-        {user ? "Logout" : "Login"}
-      </NavLink>
+      {user? (
+        <button
+          onClick={handleLogOut}
+          className="btn bg-[#fcf9f3] border-gray-400"
+        >
+          Logout
+        </button>
+      ) : (
+        <NavLink to="/login" className="btn bg-[#fcf9f3] border-gray-400">
+          Login
+        </NavLink>
+      )}
     </div>
   );
 };
