@@ -7,7 +7,7 @@
     "rating": 4.8,
     "availableStock": 10,
     "careLevel": "Easy",
-    "description": "A hardy plant that purifies indoor air and thrives in low light.",
+    "description": "The Snake Plant is a hardy, resilient houseplant that thrives in various light conditions, making it perfect for any room in your home. This striking plant features long, upright leaves with beautiful yellow edges that add visual interest to your space. Beyond its aesthetic appeal, the Snake Plant is renowned for its air-purifying abilities, effectively removing toxins like formaldehyde and benzene from your indoor environment. It's extremely tolerant of neglect and irregular watering, making it an ideal choice for busy individuals or first-time plant parents. The plant grows slowly but steadily, gradually becoming fuller and more impressive over time. Its low maintenance requirements and ability to thrive in low light conditions make it one of the most popular indoor plants.",
     "image": "https://plus.unsplash.com/premium_photo-1674237276501-595398f90f87?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=723",
     "providerName": "UrbanGreen Studio",
     "watering": {
@@ -34,7 +34,7 @@
     "rating": 4.6,
     "availableStock": 8,
     "careLevel": "Medium",
-    "description": "Elegant white blooms and glossy leaves that filter toxins from the air.",
+    "description": "The Peace Lily is an elegant houseplant known for its stunning white blooms and glossy, vibrant green leaves. This tropical plant brings both beauty and functionality to your home, as it actively filters harmful toxins like ammonia, benzene, and formaldehyde from the air. The Peace Lily produces delicate white spathes that resemble flowers, adding an exotic touch to any room. One of the plant's most helpful features is that it visibly wilts when thirsty, serving as a clear signal to water it. This makes it easier for gardeners to understand their plant's needs. The plant prefers indirect light and can even tolerate shade, making it suitable for offices and low-light areas. Its combination of aesthetic beauty, air-purifying abilities, and communicative nature makes it a favorite among plant enthusiasts.",
     "image": "https://images.unsplash.com/photo-1604762511431-6280a12cb835?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1171",
     "providerName": "Nature Bloom",
     "watering": {
@@ -61,7 +61,7 @@
     "rating": 4.6,
     "availableStock": 12,
     "careLevel": "Easy",
-    "description": "A classic indoor plant with arching green and white striped leaves.",
+    "description": "The Spider Plant is a classic indoor plant that has been beloved by gardeners for generations. Its distinctive arching green and white striped leaves create a cascading effect that looks beautiful in hanging baskets or on shelves. This versatile plant is incredibly forgiving and tolerates a wide range of growing conditions, including some neglect, making it perfect for beginners or busy plant parents. Spider Plants are also effective air purifiers, helping to remove toxins from your indoor environment and improve air quality. The plant naturally produces baby plantlets called spiderettes that dangle from the mother plant, which can be propagated to create new plants easily. It adapts well to various light conditions and grows relatively quickly, rewarding you with visible growth. Its combination of aesthetic appeal, air-purifying benefits, and ease of care makes it one of the most popular houseplants worldwide.",
     "image": "https://plus.unsplash.com/premium_photo-1673203734665-0a534c043b7f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
     "providerName": "Leafy Living",
     "watering": {
@@ -88,7 +88,7 @@
     "rating": 4.9,
     "availableStock": 15,
     "careLevel": "Easy",
-    "description": "A medicinal succulent known for its soothing gel and easy care.",
+    "description": "Aloe Vera is a remarkable succulent plant renowned for both its easy care requirements and its numerous practical uses. The plant produces thick, fleshy leaves filled with soothing, nutrient-rich gel that has been used for centuries in skincare and medicine. This remarkable gel can be harvested and applied to the skin to soothe burns, sunburns, and other irritations, making Aloe Vera a functional addition to your home. The plant stores water in its leaves, allowing it to survive long periods without watering, making it ideal for forgetful gardeners. Aloe Vera thrives in bright, sunny locations and requires minimal maintenance beyond occasional watering and well-draining soil. It grows slowly but steadily, eventually producing small rosettes that can be propagated. With its dual purpose of beauty and functionality, combined with its resilience and ease of care, Aloe Vera is an excellent choice for any plant lover.",
     "image": "https://images.unsplash.com/photo-1603436326446-74e2d65f3168?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=771",
     "providerName": "GreenNest Plants",
     "watering": {
@@ -115,7 +115,7 @@
     "rating": 4.8,
     "availableStock": 9,
     "careLevel": "Easy",
-    "description": "Glossy, dark green leaves that thrive in minimal light and neglect.",
+    "description": "The ZZ Plant is an exceptionally low-maintenance houseplant with glossy, dark green leaves that create an elegant, sophisticated appearance. This tropical plant is native to Africa and has adapted to thrive in minimal light conditions, making it perfect for offices, bathrooms, and other areas with limited natural light. The ZZ Plant's ability to tolerate neglect is legendary among plant enthusiasts; it actually prefers to dry out between waterings and can survive long periods without attention. Its attractive, feathery fronds grow in an upright, architectural manner that adds visual interest to any space. The plant grows slowly but steadily, eventually becoming fuller and more impressive over time. ZZ Plants are also excellent air purifiers, helping to remove toxins from your environment. With virtually no special requirements and tolerance for various conditions, the ZZ Plant is ideal for busy professionals or anyone looking for a beautiful, stress-free houseplant.",
     "image": "https://plus.unsplash.com/premium_photo-1681807326535-621ae5ef9da3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=725",
     "providerName": "FreshRoots Studio",
     "watering": {
@@ -142,7 +142,7 @@
     "rating": 4.6,
     "availableStock": 20,
     "careLevel": "Easy",
-    "description": "A fast-growing vine with heart-shaped leaves, perfect for hanging pots.",
+    "description": "Pothos, also known as Devil's Ivy, is a fast-growing vining plant with heart-shaped leaves that bring natural elegance to any indoor space. This incredibly forgiving plant is perfect for beginners and experienced gardeners alike, as it tolerates a wide range of growing conditions and thrives on neglect. The plant grows rapidly, creating long cascading vines that are ideal for hanging baskets, shelves, or as climbing plants on trellises and poles. Pothos features attractive green leaves that can remain lush even in low-light conditions, though brighter light encourages faster growth and more vibrant coloring. The plant is also an effective air purifier, removing toxins from your indoor environment. Pothos requires minimal watering and is extremely forgiving if you occasionally forget to water it. Its combination of rapid growth, attractive foliage, air-purifying benefits, and ease of care makes it one of the most popular and widely grown houseplants in homes and offices worldwide.",
     "image": "https://images.unsplash.com/photo-1604762512641-cc4ac4e7b279?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
     "providerName": "Nature Bloom",
     "watering": {
@@ -169,7 +169,7 @@
     "rating": 4.5,
     "availableStock": 7,
     "careLevel": "Medium",
-    "description": "Lush green fronds that add humidity and freshness to any room.",
+    "description": "The Boston Fern is a classic houseplant known for its lush, feathery fronds that add texture and freshness to any room's décor. This tropical fern is an excellent air purifier, effectively removing toxins and adding humidity to your indoor environment, making it particularly beneficial for dry climates. The plant's delicate, finely-divided fronds create an elegant, airy appearance that makes spaces feel more peaceful and naturally inviting. Boston Ferns prefer consistent moisture and high humidity levels, making them ideal for bathrooms or kitchens where moisture is naturally present. The plant thrives in bright, indirect light and should be protected from direct sunlight, which can scorch its delicate fronds. Regular misting helps maintain the humid conditions these plants love, encouraging healthy growth and lush foliage. While Boston Ferns require more attention than some houseplants, their beauty and air-purifying benefits make them well worth the effort for dedicated plant enthusiasts.",
     "image": "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764",
     "providerName": "UrbanGreen Studio",
     "watering": {
@@ -196,7 +196,7 @@
     "rating": 4.6,
     "availableStock": 11,
     "careLevel": "Easy",
-    "description": "Attractive foliage with silver patterns that tolerate low light conditions.",
+    "description": "The Chinese Evergreen is a stunning decorative houseplant renowned for its attractive foliage featuring silver, red, or pink patterns on deep green leaves. This versatile plant is exceptionally easy to care for and tolerates low light conditions remarkably well, making it suitable for offices, apartments, and any space with limited natural light. The plant grows at a moderate pace, gradually becoming fuller and more impressive over time, adding year-round visual interest to your indoor environment. Chinese Evergreen is very forgiving of neglect and irregular watering, making it perfect for busy individuals or beginning gardeners. The plant's striking variegated leaves come in numerous color combinations, allowing you to choose varieties that best match your décor preferences. It's also known to help purify indoor air by removing toxins. The combination of its attractive appearance, incredible hardiness, low maintenance requirements, and air-purifying abilities makes Chinese Evergreen an excellent choice for anyone seeking a beautiful, stress-free houseplant.",
     "image": "https://images.unsplash.com/photo-1604762512601-335085b1e11c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
     "providerName": "Leafy Living",
     "watering": {
@@ -223,7 +223,7 @@
     "rating": 4.8,
     "availableStock": 10,
     "careLevel": "Medium",
-    "description": "Thick, glossy leaves that bring a tropical feel to your space.",
+    "description": "The Rubber Plant is a striking houseplant known for its thick, glossy, deep green leaves that bring an impressive tropical feel to any living space. This statement plant can grow quite large over time, eventually becoming a focal point in your room with its dramatic appearance and commanding presence. The plant's leaves are naturally shiny and attractive, creating an elegant aesthetic that complements modern and traditional décor styles alike. Rubber Plants thrive in bright, indirect light and benefit from regular rotation to ensure even, balanced growth on all sides. The plant prefers to dry out slightly between waterings, making it relatively easy to care for compared to some tropical varieties. Its medium care requirements are well worth the stunning visual impact it provides to your interior design. Rubber Plants grow steadily and can reach impressive heights, making them perfect for those seeking a large, impressive houseplant that serves as a beautiful focal point.",
     "image": "https://images.unsplash.com/photo-1567225557594-88d73e55f2cb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
     "providerName": "GreenNest Plants",
     "watering": {
@@ -250,7 +250,7 @@
     "rating": 4.7,
     "availableStock": 6,
     "careLevel": "Medium",
-    "description": "A vibrant palm that adds freshness and improves indoor air quality.",
+    "description": "The Areca Palm is a vibrant tropical houseplant that brings exotic elegance and natural freshness to any indoor environment. This impressive palm features beautiful, feathery fronds that create a lush, tropical atmosphere reminiscent of vacation destinations. Beyond its aesthetic beauty, the Areca Palm is renowned for its exceptional air-purifying abilities, effectively removing toxins and significantly improving indoor air quality. The plant grows at a moderate pace and can eventually reach impressive heights, creating a dramatic focal point in larger rooms or living spaces. Areca Palms thrive in bright, indirect light and prefer humid conditions, making them ideal for bathrooms or kitchens where moisture naturally occurs. The plant requires regular watering and benefits from consistent feeding during the growing season to maintain vibrant, healthy fronds. While it requires more care than some houseplants, the Areca Palm's combination of tropical beauty, air-purifying benefits, and sophisticated appearance make it a worthwhile investment.",
     "image": "https://images.unsplash.com/photo-1604762512641-cc4ac4e7b279?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
     "providerName": "UrbanGreen Studio",
     "watering": {
@@ -277,7 +277,7 @@
     "rating": 4.6,
     "availableStock": 13,
     "careLevel": "Easy",
-    "description": "A charming succulent with thick oval leaves symbolizing prosperity.",
+    "description": "The Jade Plant is a charming, slow-growing succulent featuring thick, oval-shaped leaves with a naturally attractive appearance that improves with age. This plant is culturally significant in many traditions and is believed to symbolize prosperity, good fortune, and financial success, making it a popular gift choice. The Jade Plant stores water in its thick leaves, allowing it to survive extended periods without watering, making it ideal for forgetful gardeners or busy professionals. With proper care and bright light, mature Jade Plants occasionally produce delicate white or pink flowers, adding unexpected beauty to the foliage. The plant grows slowly but steadily, developing a woody stem and becoming increasingly attractive over time. Jade Plants thrive in bright, sunny locations and require well-draining soil to prevent root rot. Their combination of easy care, attractive appearance, cultural significance, and longevity makes Jade Plants excellent long-term companions that can be passed down through generations.",
     "image": "https://images.unsplash.com/photo-1604762512526-b7ce049b5764?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
     "providerName": "FreshRoots Studio",
     "watering": {
@@ -304,7 +304,7 @@
     "rating": 4.9,
     "availableStock": 5,
     "careLevel": "Hard",
-    "description": "Beautiful patterned leaves that move with light, perfect for humid rooms.",
+    "description": "The Calathea is an extraordinary decorative houseplant famous for its strikingly beautiful patterned leaves featuring intricate designs, rich colors, and mesmerizing patterns. One of the most remarkable features of Calathea is that its leaves visibly move throughout the day, folding up at night and reopening during the day in response to light cycles, creating a living, dynamic display. The plant's stunning foliage patterns include stripes, spots, and swirls in combinations of green, pink, white, and purple, making each variety unique and visually captivating. Calatheas thrive in humid environments and prefer consistently moist soil, making them ideal for bathrooms or kitchens where humidity is naturally elevated. The plant requires filtered or distilled water to prevent leaf spots caused by minerals in tap water, and it appreciates bright, indirect light away from direct sunlight. While Calatheas require more dedicated care than many houseplants, their extraordinary beauty and living leaf movements make them highly rewarding for patient, attentive plant enthusiasts seeking a truly special houseplant.",
     "image": "https://images.unsplash.com/photo-1544474921-9df05bc76d66?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
     "providerName": "Leafy Living",
     "watering": {

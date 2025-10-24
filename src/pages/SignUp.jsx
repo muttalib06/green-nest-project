@@ -5,10 +5,12 @@ import loginImg from "../assets/chris-lee-70l1tDAI6rM-unsplash 1.png";
 import { NavLink, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
 import Spinner from "../components/Spinner/Spinner";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 
 const SignUp = () => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [visible, setVisible] = useState(false);
   const navigate = useNavigate();
   const { createUser, signInWithGoogle, setUser, updateUserProfile } =
     use(AuthContext);
@@ -118,12 +120,17 @@ const SignUp = () => {
                 </div>
                 <div>
                   <label>Password</label> <br />
-                  <input
-                    type="password"
-                    name="password"
-                    placeholder="Enter Your Password"
-                    className="border text-[.8rem]  rounded-2xl px-3 py-1 mt-1 w-80"
-                  />
+                  <div className="relative">
+                    <input
+                      type={visible? "text":"password"}
+                      name="password"
+                      placeholder="Enter Your Password"
+                      className="border text-[.8rem]  rounded-2xl px-3 py-1 mt-1 w-80"
+                    />
+                    <button type="button" onClick={() => setVisible(!visible)} className="absolute right-3 top-3">
+                      {visible ? <FaEyeSlash></FaEyeSlash> : <FaEye></FaEye>}{" "}
+                    </button>
+                  </div>
                 </div>
                 <p className="text-red-500 text-[.8rem]">{error}</p>
                 <p className="text-[.8rem] mt-2">Forgot Password?</p>
