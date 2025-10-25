@@ -18,9 +18,7 @@ const PlantOfTheWeek = () => {
               <span className="italic"> perfect plant</span>
             </h2>
             <p>
-              Praesent egestas tristique nibh. Sed mollis, eros et ultrices
-              tempus, mauris ipsum aliquam libero, non adipiscing dolor urna a
-              orci.
+             Whether you’re looking for low-maintenance greenery, air-purifying plants, or something that brightens your room, we make it easy to explore and find the perfect match. Filter by light level, care needs, or aesthetic — and let your ideal plant find you.
             </p>
             <button className="btn bg-[#224229] text-white">shop Now</button>
           </div>
