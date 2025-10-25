@@ -22,6 +22,7 @@ const Login = () => {
     signIn(email, password)
       .then((result) => {
         const user = result.user;
+        setLoading(false);
         navigate("/");
       })
       .catch((error) => {
@@ -73,13 +74,17 @@ const Login = () => {
                   <label>Password</label> <br />
                   <div className="relative">
                     <input
-                      type={visible? "text":"password"}
+                      type={visible ? "text" : "password"}
                       name="password"
                       placeholder="Enter Your Password"
                       className="border text-[.8rem] rounded-2xl px-3 py-1 mt-1 w-80"
                     />
-                    <button onClick={() => setVisible(!visible)} type="button" className="absolute right-3 top-3">
-                      {visible? <FaEyeSlash></FaEyeSlash>: <FaEye></FaEye>}
+                    <button
+                      onClick={() => setVisible(!visible)}
+                      type="button"
+                      className="absolute right-3 top-3"
+                    >
+                      {visible ? <FaEyeSlash></FaEyeSlash> : <FaEye></FaEye>}
                     </button>
                   </div>
                 </div>

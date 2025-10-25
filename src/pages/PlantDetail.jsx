@@ -1,13 +1,26 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { useLoaderData, useParams } from "react-router";
-import { FaShoppingCart } from "react-icons/fa";
+import { FaShoppingCart, FaStore } from "react-icons/fa";
+import { toast, ToastContainer } from "react-toastify";
 
 const PlantDetail = () => {
   const [plant, setPlant] = useState(null);
   const plants = useLoaderData();
   const { id } = useParams();
+  const formRef = useRef();
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+
+    toast.success("Submitted successfully");
+    formRef.current.reset();
+  };
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
 
   useEffect(() => {
     const findPlant = plants.find((plant) => plant.plantId == id);
@@ -38,18 +51,15 @@ const PlantDetail = () => {
             </button>
           </div>
 
-          <div className="mt-8 border p-10 rounded space-y-5">
-            <h4 className="text-lg flex items-center gap-3">
-              {" "}
-              <FaShoppingCart></FaShoppingCart> Book a Consultation
-            </h4>
-            <form className="space-y-3">
+          <div className="mt-8 border border-gray-300 shadow p-10 rounded space-y-5">
+            <h4 className="text-lg">Book a Consultation</h4>
+            <form ref={formRef} onSubmit={handleSubmit} className="space-y-3">
               <div>
                 <label>Name</label> <br />
                 <input
                   type="text"
                   placeholder="Your Name"
-                  className="border w-full rounded-lg py-2 px-2 mt-2"
+                  className="border w-full rounded-lg py-2 px-2 mt-2 text-[.8rem] text-gray-500"
                 />
               </div>
               <div>
@@ -57,16 +67,23 @@ const PlantDetail = () => {
                 <input
                   type="email"
                   placeholder="Your Email"
-                  className="border w-full rounded-lg py-2 px-2 mt-2"
+                  className="border w-full rounded-lg py-2 px-2 mt-2 text-[.8rem] text-gray-500"
                 />
               </div>
-              <button className="bg-[#fcf9f3] border border-gray-300 w-full rounded-lg py-2 px-2 mt-2">Book Now</button>
+              <button
+                type="submit"
+                className="bg-[#656565] border text-white border-gray-300 w-full rounded-lg py-2 px-2 mt-2"
+              >
+                Book Now
+              </button>
             </form>
           </div>
         </div>
       </div>
 
       <Footer></Footer>
+
+      <ToastContainer></ToastContainer>
     </div>
   );
 };

@@ -7,6 +7,7 @@ import Login from "../pages/Login";
 import SignUp from "../pages/SignUp";
 import ProfileEdit from "../pages/ProfileEdit";
 import PlantDetail from "../pages/PlantDetail";
+import PrivateRoute from "../provider/PrivateRoute";
 
 export const router = createBrowserRouter([
   {
@@ -33,7 +34,14 @@ export const router = createBrowserRouter([
     },
     element: <Plants></Plants>,
   },
-  { path: "profile", element: <Profile></Profile> },
+  {
+    path: "profile",
+    element: (
+      <PrivateRoute>
+        <Profile></Profile>
+      </PrivateRoute>
+    ),
+  },
   { path: "edit", element: <ProfileEdit></ProfileEdit> },
   {
     path: "plant-detail/:id",
@@ -41,6 +49,10 @@ export const router = createBrowserRouter([
       const response = await fetch("/plants.json");
       return response.json();
     },
-    element: <PlantDetail></PlantDetail>,
+    element: (
+      <PrivateRoute>
+        <PlantDetail></PlantDetail>
+      </PrivateRoute>
+    ),
   },
 ]);

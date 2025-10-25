@@ -47,9 +47,11 @@ const SignUp = () => {
         updateUserProfile(name, photoUrl)
           .then(() => {
             console.log("profile updated successfully");
+            setLoading(false);
           })
           .catch((error) => {
             console.log(error.message);
+            setLoading(false);
           });
         console.log(user);
 
@@ -122,12 +124,16 @@ const SignUp = () => {
                   <label>Password</label> <br />
                   <div className="relative">
                     <input
-                      type={visible? "text":"password"}
+                      type={visible ? "text" : "password"}
                       name="password"
                       placeholder="Enter Your Password"
                       className="border text-[.8rem]  rounded-2xl px-3 py-1 mt-1 w-80"
                     />
-                    <button type="button" onClick={() => setVisible(!visible)} className="absolute right-3 top-3">
+                    <button
+                      type="button"
+                      onClick={() => setVisible(!visible)}
+                      className="absolute right-3 top-3"
+                    >
                       {visible ? <FaEyeSlash></FaEyeSlash> : <FaEye></FaEye>}{" "}
                     </button>
                   </div>

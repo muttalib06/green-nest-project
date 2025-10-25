@@ -23,18 +23,18 @@ const Navbar = () => {
       <div>
         <ul className="flex gap-5 primary-color text-[.9rem]">
           <li>
-            <NavLink to="/">HOME</NavLink>
+            <NavLink className={({isActive}) => isActive?"border-b pb-1":""} to="/">HOME</NavLink>
           </li>
           <li>
-            <NavLink to="/plants">PlANTS</NavLink>
+            <NavLink className={({isActive}) => isActive?"border-b pb-1":""} to="/plants">PlANTS</NavLink>
           </li>
           <li>
-            <NavLink to="/profile">MY PROFILE</NavLink>
+            <NavLink className={({isActive}) => isActive?"border-b pb-1":""} to="/profile">MY PROFILE</NavLink>
           </li>
         </ul>
       </div>
 
-      {user? (
+      {user ? (
         <button
           onClick={handleLogOut}
           className="btn bg-[#fcf9f3] border-gray-400"
