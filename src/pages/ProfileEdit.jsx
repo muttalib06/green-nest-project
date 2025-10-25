@@ -1,4 +1,4 @@
-import React, { use, useState } from "react";
+import React, { useContext, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { AuthContext } from "../provider/AuthProvider";
@@ -6,14 +6,12 @@ import { useNavigate } from "react-router";
 import Spinner from "../components/Spinner/Spinner";
 
 const ProfileEdit = () => {
-  const { user, updateUserProfile } = use(AuthContext);
+  const { user, updateUserProfile } = useContext(AuthContext);
   const [displayName, setDisplayName] = useState(user?.displayName || "");
   const [photoUrl, setPhotoUrl] = useState(user?.photoURL || "");
-  const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
   const handleUpdate = (e) => {
     e.preventDefault();
-    setLoading(true);
 
     updateUserProfile(displayName, photoUrl)
       .then(() => {
@@ -21,15 +19,8 @@ const ProfileEdit = () => {
       })
       .catch((error) => {
         console.log(error.message);
-      })
-      .finally(() => {
-        setLoading(false);
       });
   };
-
-  if (loading) {
-    return <Spinner></Spinner>;
-  }
   return (
     <div className="bg-[#fcf9f3]">
       <Navbar></Navbar>

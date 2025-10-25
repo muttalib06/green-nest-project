@@ -1,4 +1,4 @@
-import React, { use, useState } from "react";
+import React, { useContext, useEffect, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import loginImg from "../assets/chris-lee-70l1tDAI6rM-unsplash 1.png";
@@ -10,25 +10,46 @@ import { FaEye, FaEyeSlash } from "react-icons/fa";
 const Login = () => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+
+  // reset password state
+  const [showForgotModal, setShowForgotModal] = useState(false);
+  const [forgotEmail, setForgotEmail] = useState("");
+  const [forgotLoading, setForgotLoading] = useState(false);
+  const [forgotMessage, setForgotMessage] = useState("");
+  const [forgotError, setForgotError] = useState("");
   const [visible, setVisible] = useState(false);
   const navigate = useNavigate();
-  const { signIn, signInWithGoogle } = use(AuthContext);
+  const { signIn, signInWithGoogle, resetPassword } = useContext(AuthContext);
+  const handleResetPassword = (e) => {
+    e.preventDefault();
+    setForgotError("");
+    setForgotMessage("");
+    setForgotLoading(true);
+    resetPassword(forgotEmail)
+      .then(() => {
+        setForgotMessage("A password reset email has been sent to your Gmail");
+        setForgotLoading(false);
+        setForgotEmail("");
+      })
+      .catch((error) => {
+        setForgotError("Enter a valid registered email");
+        setForgotLoading(false);
+        console.log(error.message);
+      });
+  };
   const handleLogin = (e) => {
     e.preventDefault();
     const email = e.target.email.value;
     const password = e.target.password.value;
     setError("");
-    setLoading(true);
+
     signIn(email, password)
-      .then((result) => {
-        const user = result.user;
-        setLoading(false);
+      .then(() => {
         navigate("/");
       })
       .catch((error) => {
         console.log(error.message);
         setError("Invalid email or password.Please try again!");
-        setLoading(false);
       });
   };
 
@@ -43,6 +64,12 @@ const Login = () => {
         console.log(error.message);
       });
   };
+
+  useEffect(() => {
+    setLoading(true);
+    const timer = setTimeout(() => setLoading(false), 500);
+    return () => clearTimeout(timer);
+  }, []);
   if (loading) {
     return <Spinner></Spinner>;
   }
@@ -82,13 +109,19 @@ const Login = () => {
                     <button
                       onClick={() => setVisible(!visible)}
                       type="button"
-                      className="absolute right-3 top-3"
+                      className="absolute right-4 top-3"
                     >
                       {visible ? <FaEyeSlash></FaEyeSlash> : <FaEye></FaEye>}
                     </button>
                   </div>
                 </div>
-                <p className="text-[.8rem] mt-3">Forgot Password?</p>
+                <button
+                  onClick={() => setShowForgotModal(true)}
+                  type="button"
+                  className="text-[.8rem] mt-3 hover:text-blue-500"
+                >
+                  Forgot Password?
+                </button>
 
                 <p className="text-red-500 text-[.8rem]">{error}</p>
 
@@ -150,6 +183,54 @@ const Login = () => {
           <img className="h-90 rounded" src={loginImg} alt="" />
         </div>
       </div>
+
+      {/* Forgot Password Modal UI (Practice Version) */}
+      {showForgotModal && (
+        <div className="fixed inset-0 flex items-center justify-center  bg-gray-300 bg-opacity-40">
+          <div className="bg-white p-6 rounded-2xl w-96 shadow-lg">
+            <h3 className="text-xl font-semibold mb-3 text-center text-gray-800">
+              Reset Password
+            </h3>
+
+            <form onSubmit={handleResetPassword}>
+              <input
+                type="email"
+                value={forgotEmail}
+                onChange={(e) => setForgotEmail(e.target.value)}
+                placeholder="Enter your registered email"
+                className="border rounded-2xl px-3 py-2 w-full text-sm outline-none focus:border-green-600"
+                required
+              />
+
+              {forgotError && (
+                <p className="text-red-500 text-sm mt-2">{forgotError}</p>
+              )}
+
+              {forgotMessage && (
+                <p className="text-green-600 text-sm mt-2">{forgotMessage}</p>
+              )}
+
+              <div className="flex justify-between mt-5">
+                <button
+                  type="submit"
+                  className="bg-[#3A5B22] text-white px-4 py-2 rounded-2xl w-[48%] hover:bg-[#2f471a]"
+                >
+                  {forgotLoading ? "sending..." : "Send Reset Link"}
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setShowForgotModal(false)}
+                  className="border border-gray-400 text-gray-700 px-4 py-2 rounded-2xl w-[48%] hover:bg-gray-100"
+                >
+                  Cancel
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      )}
+
       <Footer></Footer>
     </div>
   );

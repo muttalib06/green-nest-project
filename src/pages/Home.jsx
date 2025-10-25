@@ -12,6 +12,10 @@ const Home = () => {
     const filteredData = plantsData.filter((plant) => plant.rating > 4.6);
     setPlants(filteredData);
   }, [plantsData]);
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
   return (
     <div className="max-w-[80%] mx-auto mt-5">
       <h2 className="text-center text-3xl">Most Popular</h2>

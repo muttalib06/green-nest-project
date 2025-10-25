@@ -2,11 +2,12 @@ import React, { useEffect, useRef, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { useLoaderData, useParams } from "react-router";
-import { FaShoppingCart, FaStore } from "react-icons/fa";
 import { toast, ToastContainer } from "react-toastify";
+import Spinner from "../components/Spinner/Spinner";
 
 const PlantDetail = () => {
   const [plant, setPlant] = useState(null);
+  const [loading, setLoading] = useState(false);
   const plants = useLoaderData();
   const { id } = useParams();
   const formRef = useRef();
@@ -26,6 +27,16 @@ const PlantDetail = () => {
     const findPlant = plants.find((plant) => plant.plantId == id);
     setPlant(findPlant);
   }, [plants, id]);
+
+  useEffect(() => {
+    setLoading(true);
+    const timer = setTimeout(() => setLoading(false), 500);
+    return () => clearTimeout(timer);
+  }, []);
+
+  if(loading){
+    return <Spinner></Spinner>
+  }
 
   return (
     <div>

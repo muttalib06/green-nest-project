@@ -1,4 +1,4 @@
-import React, { use, useState } from "react";
+import React, { useContext, useEffect, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import loginImg from "../assets/chris-lee-70l1tDAI6rM-unsplash 1.png";
@@ -8,12 +8,13 @@ import Spinner from "../components/Spinner/Spinner";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
 
 const SignUp = () => {
+  const { createUser, signInWithGoogle, setUser, updateUserProfile } =
+    useContext(AuthContext);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [visible, setVisible] = useState(false);
   const navigate = useNavigate();
-  const { createUser, signInWithGoogle, setUser, updateUserProfile } =
-    use(AuthContext);
+
   const handleSignUp = (e) => {
     e.preventDefault();
     const email = e.target.email.value;
@@ -38,20 +39,16 @@ const SignUp = () => {
       setError("Password must contain at least one lowercase letter (a-z)!");
       return;
     }
-    setLoading(true);
+
     createUser(email, password)
       .then((result) => {
         const user = result.user;
         setUser(user);
 
         updateUserProfile(name, photoUrl)
-          .then(() => {
-            console.log("profile updated successfully");
-            setLoading(false);
-          })
+          .then(() => {})
           .catch((error) => {
             console.log(error.message);
-            setLoading(false);
           });
         console.log(user);
 
@@ -59,7 +56,6 @@ const SignUp = () => {
       })
       .catch((error) => {
         console.log(error.message);
-        setLoading(false);
       });
   };
 
@@ -75,6 +71,15 @@ const SignUp = () => {
       });
   };
 
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
+  useEffect(() => {
+    setLoading(true);
+    const timer = setTimeout(() => setLoading(false), 500);
+    return () => clearTimeout(timer);
+  }, []);
   if (loading) {
     return <Spinner></Spinner>;
   }

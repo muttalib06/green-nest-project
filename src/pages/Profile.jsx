@@ -1,11 +1,23 @@
-import React, { use, useState } from "react";
+import React, { useContext, useEffect, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { AuthContext } from "../provider/AuthProvider";
 import { NavLink, Outlet } from "react-router";
+import Spinner from "../components/Spinner/Spinner";
 
 const Profile = () => {
-  const { user } = use(AuthContext);
+  const { user } = useContext(AuthContext);
+  const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    setLoading(true);
+    const timer = setTimeout(() => setLoading(false), 500);
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (loading) {
+    return <Spinner></Spinner>;
+  }
 
   return (
     <div className="bg-[#fcf9f3]">
