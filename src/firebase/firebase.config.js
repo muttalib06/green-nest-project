@@ -5,12 +5,12 @@ import { initializeApp } from "firebase/app";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyC0zDfBlxhGgWkmeE-NJHP6jd0B0KPC2Dk",
-  authDomain: "indoor-gardern-auth.firebaseapp.com",
-  projectId: "indoor-gardern-auth",
-  storageBucket: "indoor-gardern-auth.firebasestorage.app",
-  messagingSenderId: "1031000076603",
-  appId: "1:1031000076603:web:b82828ebcd388c3d13871e"
+  apiKey: import.meta.env.VITE_apiKey,
+  authDomain: import.meta.env.VITE_authDomain,
+  projectId: import.meta.env.VITE_projectId,
+  storageBucket: import.meta.env.VITE_storageBucket,
+  messagingSenderId: import.meta.env.VITE_messagingSenderId,
+  appId: import.meta.env.VITE_appId,
 };
 
 // Initialize Firebase

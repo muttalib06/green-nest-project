@@ -88,10 +88,10 @@ const SignUp = () => {
       <header className="bg-[#fcf9f3]">
         <Navbar></Navbar>
       </header>
-      <div className="  flex justify-center items-center flex-col mt-20 p-20">
-        <h2 className="md:text-3xl font-bold my-4">Sign Up and Grow With Us</h2>
+      <div className="  flex justify-center items-center flex-col mt-20 p-20 px-4 md:px-0">
+        <h2 className="text-[.8rem] md:text-3xl font-bold my-4">Sign Up and Grow With Us</h2>
 
-        <div className=" bg-white flex gap-20  items-center p-20 rounded px-4 md:px-0">
+        <div className=" bg-white flex gap-20  items-center p-20 rounded">
           <div>
             <div className="flex items-center justify-between">
               <form onSubmit={handleSignUp} className="space-y-3">
