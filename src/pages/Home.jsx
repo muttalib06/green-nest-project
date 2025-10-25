@@ -17,9 +17,9 @@ const Home = () => {
     window.scrollTo(0, 0);
   }, []);
   return (
-    <div className="max-w-[80%] mx-auto mt-5">
+    <div className="md:max-w-[80%] mx-auto mt-5">
       <h2 className="text-center text-3xl">Most Popular</h2>
-      <div className="grid grid-cols-3 gap-6 mt-5">
+      <div className="grid md:grid-cols-3 gap-6 mt-5">
         {plants.map((plant) => (
           <PlantsCard key={plant.plantId} plant={plant}></PlantsCard>
         ))}

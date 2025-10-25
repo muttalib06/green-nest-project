@@ -23,7 +23,7 @@ const PlantCare = ({ plantsData }) => {
   };
 
   return (
-    <div className="mt-10 flex justify-between items-start gap-20">
+    <div className="mt-10 flex-col md:flex-row  flex justify-between items-center md:items-start gap-20">
       <div>
         <h3 className="font-bold text-xl">All Plants</h3>
         <ul className="mt-5 space-y-3">
@@ -43,7 +43,7 @@ const PlantCare = ({ plantsData }) => {
         </ul>
       </div>
 
-      <div className="flex-2 border-l pl-8 space-y-2">
+      <div className="flex-2 border-l pl-0 px-2 md:px-0 md:pl-8 space-y-2">
         {/* watering */}
         <div className="group rounded-xl p-6 shadow">
           <div className="flex items-center mb-4">

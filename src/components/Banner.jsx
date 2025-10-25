@@ -23,10 +23,10 @@ const Banner = () => {
       >
         <SwiperSlide>
           {" "}
-          <div className=" bg-[#a9bc9c] h-[31.25rem]">
-            <div className=" flex justify-between items-center max-w-[80%] mx-auto">
+          <div className=" bg-[#a9bc9c]">
+            <div className="flex-col md:flex-row flex justify-between items-center text-center md:text-left max-w-[80%] mx-auto">
               <div className="flex-1 space-y-3">
-                <h1 className="text-4xl">
+                <h1 className="text-4xl mt-5 md:mt-0">
                   Uncomplicate <br /> indoor{" "}
                   <span className="italic">gardening</span>
                 </h1>
@@ -50,10 +50,10 @@ const Banner = () => {
         </SwiperSlide>
         <SwiperSlide>
           {" "}
-          <div className="bg-[#dbcaba] h-[31.25rem]">
-            <div className=" flex justify-between items-center max-w-[80%] mx-auto">
+          <div className="bg-[#dbcaba]">
+            <div className=" flex-col md:flex-row flex justify-between text-center md:text-left items-center max-w-[80%] mx-auto">
               <div className="flex-1 space-y-3">
-                <h1 className="text-4xl">
+                <h1 className="text-4xl mt-5 md:mt-0">
                   Give the<br /> gift of{" "}
                   <span className="italic">greenery</span>
                 </h1>
@@ -77,10 +77,10 @@ const Banner = () => {
         </SwiperSlide>
         <SwiperSlide>
           {" "}
-          <div className="bg-[#938d75] h-[31.25rem]">
-            <div className=" flex justify-between items-center max-w-[80%] mx-auto">
+          <div className="bg-[#938d75]">
+            <div className=" flex-col md:flex-row flex justify-between items-center text-center md:text-left max-w-[80%] mx-auto">
               <div className="flex-1 space-y-3">
-                <h1 className="text-4xl">
+                <h1 className="text-4xl mt-5 md:mt-0">
                   Everyone loves a <br /> green{" "}
                   <span className="italic">gift</span>
                 </h1>

@@ -78,12 +78,12 @@ const Login = () => {
       <header className="bg-[#fcf9f3]">
         <Navbar></Navbar>
       </header>
-      <div className="  flex justify-center items-center flex-col mt-20 p-20">
-        <h2 className="text-3xl font-bold my-4">
+      <div className="flex justify-center items-center flex-col mt-20 p-20">
+        <h2 className="md:text-3xl font-bold my-4">
           Sign In and Grow Your Indoor Garden
         </h2>
 
-        <div className=" bg-white flex gap-20  items-center p-20 rounded">
+        <div className=" bg-white flex gap-20  items-center p-20 rounded px-4 md:px-0">
           <div>
             <div className="flex items-center justify-between">
               <form onSubmit={handleLogin}>
@@ -180,7 +180,7 @@ const Login = () => {
               </span>
             </p>
           </div>
-          <img className="h-90 rounded" src={loginImg} alt="" />
+          <img className="h-90 rounded hidden md:block" src={loginImg} alt="" />
         </div>
       </div>
 

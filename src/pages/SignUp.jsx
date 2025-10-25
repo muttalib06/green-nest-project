@@ -89,9 +89,9 @@ const SignUp = () => {
         <Navbar></Navbar>
       </header>
       <div className="  flex justify-center items-center flex-col mt-20 p-20">
-        <h2 className="text-3xl font-bold my-4">Sign Up and Grow With Us</h2>
+        <h2 className="md:text-3xl font-bold my-4">Sign Up and Grow With Us</h2>
 
-        <div className=" bg-white flex gap-20  items-center p-20 rounded">
+        <div className=" bg-white flex gap-20  items-center p-20 rounded px-4 md:px-0">
           <div>
             <div className="flex items-center justify-between">
               <form onSubmit={handleSignUp} className="space-y-3">
@@ -201,7 +201,7 @@ const SignUp = () => {
               </span>
             </p>
           </div>
-          <img className="h-96 rounded" src={loginImg} alt="" />
+          <img className="h-96 rounded hidden md:block" src={loginImg} alt="" />
         </div>
       </div>
       <Footer></Footer>

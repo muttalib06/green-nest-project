@@ -20,9 +20,9 @@ if(loading) {
     <div className="bg-[#fcf9f3]">
       <Navbar></Navbar>
 
-      <div className="max-w-[80%] mx-auto mt-5">
+      <div className="md:max-w-[80%] mx-auto mt-10">
         <h2 className="text-center text-3xl">All Plants</h2>
-        <div className="grid grid-cols-3 gap-6 mt-5">
+        <div className="grid md:grid-cols-3 gap-6 mt-5">
           {plantsData.map((plant) => (
             <PlantsCard key={plant.plantId} plant={plant}></PlantsCard>
           ))}

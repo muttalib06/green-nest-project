@@ -6,8 +6,8 @@ import person4 from "../assets/person4.jpg";
 
 const ExpertTeam = () => {
   return (
-    <div className="flex items-center gap-5 mt-10">
-      <div className="grid grid-cols-2 flex-1 gap-3">
+    <div className="flex-col md:flex-row flex items-center gap-5 mt-10">
+      <div className="grid md:grid-cols-2 flex-1 gap-3">
         <div className="shadow flex justify-center items-center flex-col py-5 px-3 border border-gray-300 space-y-3 rounded">
                 <img className="w-20 h-20 rounded-full" src={person1} alt="" />
                 <h3 className="font-semibold">Ethan Leaf</h3>
@@ -35,7 +35,7 @@ const ExpertTeam = () => {
         
       </div>
 
-      <div className="flex-1">
+      <div className="flex-1 text-justify px-4 md:px-0">
        <p>Our team of passionate green experts is here to guide you on your indoor plant journey. From choosing the right plants for your home to offering personalized care tips, each expert brings unique knowledge and years of experience in nurturing nature indoors. Meet the people who make your space greener, fresher, and full of life!</p>
       </div>
     </div>

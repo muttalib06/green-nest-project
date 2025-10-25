@@ -41,10 +41,10 @@ const PlantDetail = () => {
   return (
     <div>
       <Navbar></Navbar>
-      <div className="my-10 max-w-[90%] mx-auto flex gap-8">
-        <img className="flex-1 w-96" src={plant?.image} alt="" />
+      <div className="my-10 max-w-[90%] mx-auto md:flex gap-8">
+        <img className="md:flex-1 w-96" src={plant?.image} alt="" />
 
-        <div className="flex-1">
+        <div className="md:flex-1">
           <div className="space-y-2">
             <h3 className="text-2xl">{plant?.plantName}</h3>
             <p className="text-xl">${plant?.price}</p>

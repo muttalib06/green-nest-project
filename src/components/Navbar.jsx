@@ -14,7 +14,7 @@ const Navbar = () => {
       });
   };
   return (
-    <div className="max-w-[80%] mx-auto flex justify-between items-center py-5">
+    <div className="max-w-[80%] mx-auto flex flex-col space-y-3 md:space-y-0 md:flex-row justify-between items-center py-5">
       <div className="text-2xl flex gap-2 items-center">
         <img className="w-20" src={logo} alt="" />
         <h2 className="font-bold text-[#224229]">Green Nest</h2>

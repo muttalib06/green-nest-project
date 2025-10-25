@@ -24,7 +24,7 @@ const ProfileEdit = () => {
   return (
     <div className="bg-[#fcf9f3]">
       <Navbar></Navbar>
-      <div className="flex justify-center items-center flex-col mt-20">
+      <div className="flex justify-center items-center flex-col mt-20 px-5 md:px-0">
         <div className="flex justify-start flex-col space-y-3">
           <h2 className="font-bold text-2xl">Edit Profile</h2>
           <p>
