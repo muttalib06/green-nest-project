@@ -3,6 +3,7 @@ import { useLoaderData } from "react-router";
 import PlantsCard from "../components/PlantsCard";
 import PlantCare from "../components/PlantCare";
 import ExpertTeam from "../components/ExpertTeam";
+import PlantOfTheWeek from "../components/PlantOfTheWeek";
 
 const Home = () => {
   const [plants, setPlants] = useState([]);
@@ -36,6 +37,11 @@ const Home = () => {
       <div className="mt-10">
         <h2 className="text-center text-3xl">Meet Our Green Expert</h2>
         <ExpertTeam></ExpertTeam>
+      </div>
+
+      {/* weekly plant */}
+      <div className="text-center mt-20">
+        <PlantOfTheWeek></PlantOfTheWeek>
       </div>
     </div>
   );

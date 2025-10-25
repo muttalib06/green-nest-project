@@ -55,7 +55,8 @@ const SignUp = () => {
         navigate("/");
       })
       .catch((error) => {
-        console.log(error.message);
+        setError(error.code)
+        console.log(error)
       });
   };
 

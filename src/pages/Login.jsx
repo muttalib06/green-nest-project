@@ -2,7 +2,7 @@ import React, { useContext, useEffect, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import loginImg from "../assets/chris-lee-70l1tDAI6rM-unsplash 1.png";
-import { NavLink, useNavigate } from "react-router";
+import { NavLink, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
 import Spinner from "../components/Spinner/Spinner";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
@@ -19,7 +19,12 @@ const Login = () => {
   const [forgotError, setForgotError] = useState("");
   const [visible, setVisible] = useState(false);
   const navigate = useNavigate();
+  const location = useLocation();
+  const from = location.state?.from?.pathname || "/";
+  console.log(from);
+
   const { signIn, signInWithGoogle, resetPassword } = useContext(AuthContext);
+  // reset function
   const handleResetPassword = (e) => {
     e.preventDefault();
     setForgotError("");
@@ -45,7 +50,7 @@ const Login = () => {
 
     signIn(email, password)
       .then(() => {
-        navigate("/");
+        navigate(from, { replace: true });
       })
       .catch((error) => {
         console.log(error.message);
@@ -57,7 +62,7 @@ const Login = () => {
     signInWithGoogle()
       .then((result) => {
         const user = result.user;
-        navigate("/");
+        navigate(from, { replace: true });
         console.log(user);
       })
       .catch((error) => {

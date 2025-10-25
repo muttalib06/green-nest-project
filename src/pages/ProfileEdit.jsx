@@ -36,7 +36,7 @@ const ProfileEdit = () => {
 
           <form onSubmit={handleUpdate} className="space-y-3 mt-3">
             <div className="border p-4 rounded-xl">
-              <label>Name</label> <br />
+              <label className="font-semibold">Name</label> <br />
               <input
                 onChange={(e) => setDisplayName(e.target.value)}
                 type="text"
@@ -45,12 +45,12 @@ const ProfileEdit = () => {
               />
             </div>
             <div className="border p-4 rounded-xl">
-              <label>Photo URL</label> <br />
+              <label className="font-semibold">Photo URL</label> <br />
               <input
                 onChange={(e) => setPhotoUrl(e.target.value)}
                 type="text"
                 value={photoUrl}
-                className="focus:outline-none"
+                className="focus:outline-none w-full"
               />
             </div>
             <button type="submit" className="bg-[#b3a394] btn rounded-xl">
