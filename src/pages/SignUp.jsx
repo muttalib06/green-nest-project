@@ -8,12 +8,13 @@ import Spinner from "../components/Spinner/Spinner";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
 
 const SignUp = () => {
-  const { createUser, signInWithGoogle, setUser, updateUserProfile } =
+  const {user, createUser, signInWithGoogle, setUser, updateUserProfile } =
     useContext(AuthContext);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [visible, setVisible] = useState(false);
   const navigate = useNavigate();
+
 
   const handleSignUp = (e) => {
     e.preventDefault();
